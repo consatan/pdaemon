@@ -1,3 +1,5 @@
+
+
 #### PDaemon
 Running PHP script in daemon mode at CLI. **Not available on Windows platforms**.
 
@@ -19,7 +21,7 @@ composer require consatan/pdaemon
 ##### Download from github
 
 ```shell
-git clone https://consatan.github.com/pdaemon.git
+git clone https://github.com/consatan/pdaemon.git
 ```
 
 
